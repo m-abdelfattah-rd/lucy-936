@@ -1214,6 +1214,7 @@ export default function Dashboard({ owner, demo = false }: { owner: string; demo
         )}
 
         <nav className="rail" aria-label="أقسام اللوحة">
+          <a href="/command-center" className="railcard glass" style={{textDecoration:'none'}}><span>مركز القيادة ↗</span></a>
           {PLANETS.map((pl) => {
             const info = planetStat(pl.id, board, railStats);
             return (
@@ -1804,4 +1805,3 @@ export default function Dashboard({ owner, demo = false }: { owner: string; demo
     </>
   );
 }
-
